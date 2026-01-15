@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jtech Appliance Trading</title>
+
+  <!-- Google font (kept in head) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="Jtech.css">
+</head>
+
+<body>
+
+  <video id="bg-video" autoplay muted loop playsinline>
+    <source src="Background.mp4" type="video/mp4">
+  </video>
+
+  <header>
+    <div class="brand">
+      <img src="JT logo.jpg" alt="JTECH Logo">
+      <h1>JTECH APPLIANCE TRADING</h1>
+    </div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home" aria-label="Home — Jtech Appliance Trading">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Trusted Appliances & Services</div>
+      <h1 class="hero-title">Complete & Reliable Appliances for Home and Business</h1>
+      <p class="hero-sub">From purchase guidance and site surveys to professional installation and maintenance — Jtech helps you pick, install, and keep appliances performing at their best.</p>
+
+      <div class="hero-ctas">
+        <a href="#products" class="btn-primary" >View Products</a>
+        <a href="#services" class="btn-ghost" >Our Services</a>
+      </div>
+
+      <div class="feature-list" aria-hidden="false">
+        <div class="feature"><b>₱</b> Competitive Pricing</div>
+        <div class="feature"><b>⚡</b> Fast Response</div>
+        <div class="feature"><b>✅</b> Certified Technicians</div>
+        <div class="feature"><b>🚚</b> Secure Delivery</div>
+      </div>
+    </div>
+
+    <div class="hero-right" aria-hidden="false">
+      <div class="preview-card" role="group" aria-label="Featured product preview">
+        <div class="preview-media">
+          <img src="refrigerator.jpg" alt="Featured Refrigerator">
+        </div>
+        <div class="preview-title">Featured — Refrigerator</div>
+        <div class="preview-row">
+          <div class="preview-price">₱18,500</div>
+          <div style="color:#6b7788; font-size:13px;">Free basic delivery</div>
+          <div class="preview-cta">
+            <button class="inquire-btn" data-scroll-target="#contact" type="button">Inquire</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-indicator" href="#products" title="Scroll to products">
+      <div class="chev" aria-hidden="true">
+        <svg width="12" height="12" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 16.5l-7-7 1.4-1.4L12 13.7l5.6-5.6L19 9.5z"/></svg>
+      </div>
+      <div>Browse products</div>
+    </a>
+  </section>
+
+  <section class="services" id="services" aria-label="Services">
+    <h2>Services</h2>
+
+    <div class="divider" aria-hidden="true" style="height:6px; width:120px; background:linear-gradient(90deg,#2a247b,#1D3F69); border-radius:6px; margin-bottom:12px;"></div>
+
+    <p class="lead">End-to-end appliance services delivered by trained technicians. Use the single Book button below to request a slot or Contact for details.</p>
+
+    <div class="service-grid">
+      <div class="service-card" aria-labelledby="srv-survey">
+        <div class="top">
+          <div class="service-icon" aria-hidden="true">🔎</div>
+          <div class="service-content">
+            <h4 id="srv-survey">Survey</h4>
+            <p>On-site inspection, measurements and recommendations so you buy the right appliance for the space.</p>
+            <div class="service-includes">
+              <div class="include">Site measurement</div>
+              <div class="include">Model suggestion</div>
+            </div>
+            <div class="service-price">Price: ₱1,000</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card" aria-labelledby="srv-install">
+        <div class="top">
+          <div class="service-icon" aria-hidden="true">🔧</div>
+          <div class="service-content">
+            <h4 id="srv-install">Installation</h4>
+            <p>Complete installation including wiring/plumbing, secure mounting and operational testing.</p>
+            <div class="service-includes">
+              <div class="include">Electrical setup</div>
+              <div class="include">Operational testing</div>
+            </div>
+            <div class="service-price">Price: ₱2,500</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card" aria-labelledby="srv-maint">
+        <div class="top">
+          <div class="service-icon" aria-hidden="true">🛠️</div>
+          <div class="service-content">
+            <h4 id="srv-maint">Maintenance</h4>
+            <p>Preventive maintenance and checks to keep appliances efficient and reduce breakdowns.</p>
+            <div class="service-includes">
+              <div class="include">Performance check</div>
+              <div class="include">Minor repairs</div>
+            </div>
+            <div class="service-price">Price: ₱1,800</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-card" aria-labelledby="srv-clean">
+        <div class="top">
+          <div class="service-icon" aria-hidden="true">🧼</div>
+          <div class="service-content">
+            <h4 id="srv-clean">Cleaning</h4>
+            <p>Deep cleaning of condensers, filters and interiors to improve performance and hygiene.</p>
+            <div class="service-includes">
+              <div class="include">Deep cleaning</div>
+              <div class="include">Sanitization</div>
+            </div>
+            <div class="service-price">Price: ₱1,500</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:18px;">
+      <button class="btn-primary" data-scroll-target="#contact">Book a Service</button>
+    </div>
+
+    <div style="margin-top:14px;">
+      <details>
+        <summary>Do you offer parts?</summary>
+        <p>Yes — we carry common spare parts and use genuine or recommended components when needed.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Products</h2>
+
+    <div class="product-grid">
+      <div class="card">
+        <h3>Refrigerator</h3>
+        <img src="refrigerator.jpg" alt="Refrigerator" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱18,500</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+
+      <div class="card">
+        <h3>Washing Machine</h3>
+        <img src="Washing machine.jpg" alt="Washing Machine" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱12,000</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+
+      <div class="card">
+        <h3>Air Conditioner</h3>
+        <img src="Air conditioner.jpg" alt="Air Conditioner" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱28,000</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+
+      <div class="card">
+        <h3>Gas range</h3>
+        <img src="Gas range.jpg" alt="Gas range" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱8,000</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+
+      <div class="card">
+        <h3> Rice Cooker</h3>
+        <img src="Rice cooker.jpg" alt="Rice Cooker" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱950</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+
+      <div class="card">
+        <h3>Gas Stove</h3>
+        <img src="Gas stove.jpg" alt="Gas Stove" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱699</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+
+      <div class="card">
+        <h3>Desk Fan</h3>
+        <img src="Desk fan.jpg" alt="Desk Fan" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱1,150</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+
+      <div class="card">
+        <h3>Coffee Maker</h3>
+        <img src="Coffee Maker.jpg" alt="Coffee Maker" style="width:100%; max-height:150px; object-fit:contain; margin:15px 0; border-radius:8px;">
+        <p class="price">₱858</p>
+        <button class="inquire-btn" data-scroll-target="#contact">Inquire</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-label="About Jtech Appliance Trading">
+    <div class="text">
+      <h3>About Jtech</h3>
+      <p>We supply quality appliances and professional services — site surveys, installation, maintenance and cleaning — backed by experienced technicians and clear pricing.</p>
+      <div class="actions">
+        <a href="#services" class="btn-primary">Our Services</a>
+        <a href="#contact" class="btn-primary">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="visual" aria-hidden="true">
+      <img src="Technicians at work.jpg" alt="Technicians at work">
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 Phone: 0967 891 9120</p>
+    <p>📧 Email: venson800@gmail.com</p>
+    <p>🌐 Facebook: JTECH Appliances Trading</p>
+  </section>
+
+  <!-- External JavaScript -->
+  <script src="Jtech.js" defer></script>
+</body>
+</html>
